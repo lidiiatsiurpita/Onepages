@@ -1,0 +1,115 @@
+* {
+  scroll-behavior: smooth;
+}
+header > img {
+  max-width: 100%;
+  width: auto;
+  height: auto;
+}
+nav {
+  background-color: black;
+  height: 100px;
+  line-height: 100px;
+  position: sticky;
+  top: 0;
+}
+nav > ul {
+  text-align: center;
+}
+nav > ul > li {
+  display: inline;
+  padding: 20px;
+}
+nav > ul > li > a {
+  color: rgb(236, 15, 15);
+  text-decoration: none;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+nav > ul > li > a:hover {
+  color: rgb(234, 82, 161);
+}
+#sekcja1,
+#sekcja2,
+#sekcja3,
+#sekcja4 {
+  margin-left: 100px;
+  margin-right: 100px;
+}
+
+footer {
+  height: 100px;
+  background-color: black;
+  text-align: center;
+  line-height: 100px;
+}
+footer > p > a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  color: rgb(236, 15, 15);
+}
+footer > p > a:hover {
+  color: rgb(234, 82, 161);
+}
+#parallax1 {
+  height: 40vh;
+  width: 100%;
+  background-image: url("./images/obraz1.jpg");
+  background-size: cover;
+  display: table;
+  background-attachment: fixed;
+}
+#parallax2 {
+  height: 40vh;
+  width: 100%;
+  background-image: url("./images/obraz2.jpg");
+  background-size: cover;
+  display: table;
+  background-attachment: fixed;
+}
+
+#parallax3 {
+  height: 40vh;
+  width: 100%;
+  background-image: url("./images/obraz3.jpg");
+  background-size: cover;
+  display: table;
+  background-attachment: fixed;
+}
+.o1 {
+  border: 5px solid red;
+  transition: 1s ease;
+}
+.o1:hover {
+  filter: hue-rotate(200deg);
+  border-top-left-radius: 50px;
+  border-bottom-right-radius: 50px;
+  transition: 1s ease;
+  box-shadow: 0px 0px 10px red;
+}
+.o2 {
+  transition: 1s ease;
+}
+.o2:hover {
+  transition: 1s ease;
+  filter: sepia(50%);
+  transform: rotate(180deg);
+}
+.o3 {
+  transition: 1s ease;
+}
+.o3:hover {
+  transition: 1s ease;
+  transform: scale(1.2);
+  filter: grayscale(100%);
+}
+.o4 {
+  transition: 1s ease;
+}
+.o4:hover {
+  transition: 1s ease;
+  border-radius: 100px;
+  filter: saturate(150%);
+  transform: rotate(360deg);
+}
